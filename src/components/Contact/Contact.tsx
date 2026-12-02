@@ -2,14 +2,14 @@ import { Row, Col, Container } from "react-bootstrap";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhone, faEnvelope, faFile } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
-import "./Contact.css";
+import "../Contact/Contact.css";
 import { useState } from "react";
 
 export default function Contact() {
   const number = "8200385875";
   const gmail:string = "rahulparmar1339950@gmail.com";
   const firstResume:string = "Rahul_Parmar_Resume.pdf";
-  const secondResume:string = "Rahul-Parmar-Resume.pdf";
+  const secondResume:string = "Rahul Parmar - Front-End Developer Resume.pdf";
 
   const [copied, setCopied] = useState<string>("");
   const [resume, setResume] = useState<boolean>(false);
