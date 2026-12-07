@@ -40,7 +40,7 @@ export default function About() {
                     <Row className='profileIntroBox'>
                         <Col xs={12} md={6} className="glow-section">
                             <div className="glow-circle">
-                                <img className='profileImage' src="profile.jpg" alt="Profile Picture" />
+                                <img className='profileImage' src="profile.webp" alt="Profile Picture" />
                             </div>
                             <div className="label">
                                 <h2>Rahul Parmar</h2>
